@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-11-27T11:38:07.785439+00:00",
+  "date_local": "2026-11-27",
+  "source_commit": "a8589dd",
+  "not_committed_by_user_request": true,
+  "registration_kind": "timestamped local immutable plan before generations; not an external timestamp authority",
+  "temperatures": [
+    0,
+    0.7
+  ],
+  "new_generations_per_model": 744,
+  "total_new_generations": 1488,
+  "scope": "24 A/B/F at T0 once and T0.7 five times, 100 E rows x shots 0/5/20 at each temperature once. C/D are not needed for H5/H10/H12/H7 and are not rerun.",
+  "baseline": "Fresh T0 controls from the same session; historical T0 shown separately, not pooled.",
+  "H5": "Secondary pair GigaChat-Qwen: gap_A minus gap_B; confirm if 95% paired bootstrap lower>0, reject if upper<=0, otherwise insufficient_data. Original primary Yandex-Qwen unchanged and not retested.",
+  "H10": "Original signed confidence gap and cluster bootstrap on A/B/F, replicate 1 at T0.7; other draws not treated as independent tasks.",
+  "H12": "Original paired F1 vs frozen LogisticRegression predictions, 5-shot noninferiority margin .05, 20-shot inferiority, one-sided 95% bounds. Same 100 rows, same train5/train20.",
+  "H7": "T0.7 majority of 5 vs fresh T0 on same 24 A/B/F tasks. Numeric answers grouped by predeclared rounding below, without access to reference; require >=3/5 valid matching answers. Tie/plurality without 3 votes = no consensus = incorrect. F07 string and Boolean answers exact. No confidence aggregation claim.",
+  "H7_numeric_vote": "Scientific notation rounded to 2 significant digits, then decoded as float (e.g. .6666 -> .67). Task A06 class uses exact integer. Predefined quantization can introduce boundary errors; report vote groups and raw values. Scoring final vote by unchanged task tolerance. This is a defined aggregation rule, not semantic perfect majority.",
+  "H7_statistics": "95% cluster bootstrap delta majority-minus-T0 with F pairs clustered; exact paired McNemar + Holm across two models. Confirm if CI lower>0 and Holm p<.05; reject if upper<=0; otherwise insufficient_data. Point estimates alone do not prove gain.",
+  "predictions_before_new_run": {
+    "H5_secondary": "insufficient_data",
+    "H10_both": "confirm",
+    "H12_both": "insufficient_data",
+    "H7_both": "confirm"
+  },
+  "known_prior_results": true,
+  "parser": "same frozen yandex_runner parse_response; invalid JSON/incomplete kept as failures; no content retries",
+  "local_sampling": {
+    "top_p": 1.0,
+    "top_k": 40,
+    "min_p": 0.05,
+    "typical_p": 1.0,
+    "repeat_penalty": 1.0,
+    "n_ctx": 8192,
+    "n_gpu_layers": -1,
+    "max_tokens": 4096,
+    "thinking": "disabled, same empty think template",
+    "seed": "unique deterministic seed per planned job"
+  },
+  "gigachat_sampling": "Only temperature changed; same model ID, 4096 max_tokens, no tools, seed not supported/requested, provider effective temperature unknown.",
+  "network_policy": "429 rejected requests up to 3 attempts; other HTTP4xx stop. Unknown outcome/5xx/transport error stop without automatic regeneration; saved responses never re-requested.",
+  "budget": "100 RUB maximum historical tariff-equivalent safety cap; free quota is used if available, no top-up/purchase.",
+  "source_urls": [
+    "https://developers.sber.ru/docs/ru/gigachat/prompts-hub/prompt-engineering",
+    "https://llama-cpp-python.readthedocs.io/en/latest/api-reference/"
+  ],
+  "runner_sha256": "d94db9558e7b9cb58fc04fb9142297a29b1b2a21ff4eb0ca3249bb6fd9db4c91",
+  "planned_jobs_sha256": "32a1ad782bbef8b166724193446ca5b9dd981aa95409f1424d639ee8555ae6a3"
+}

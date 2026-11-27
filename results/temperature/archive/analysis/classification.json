@@ -1,0 +1,326 @@
+[
+  {
+    "model": "GigaChat-2",
+    "temperature": 0,
+    "shots": 0,
+    "f1_minority": 0.5401459854014599,
+    "balanced_accuracy": 0.5,
+    "accuracy": 0.37,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.37,
+    "ci": {
+      "f1_minority": [
+        0.43719242125984253,
+        0.6394557823129252
+      ],
+      "balanced_accuracy": [
+        0.5,
+        0.5
+      ],
+      "accuracy": [
+        0.27975000000000005,
+        0.47
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "GigaChat-2",
+    "temperature": 0,
+    "shots": 5,
+    "f1_minority": 0.6065573770491803,
+    "balanced_accuracy": 0.6190476190476191,
+    "accuracy": 0.52,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.52,
+    "ci": {
+      "f1_minority": [
+        0.49122807017543857,
+        0.706766917293233
+      ],
+      "balanced_accuracy": [
+        0.5671641791044776,
+        0.6759508547008547
+      ],
+      "accuracy": [
+        0.42,
+        0.62
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "GigaChat-2",
+    "temperature": 0,
+    "shots": 20,
+    "f1_minority": 0.8395061728395061,
+    "balanced_accuracy": 0.8800943800943801,
+    "accuracy": 0.87,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.87,
+    "ci": {
+      "f1_minority": [
+        0.7469799196787148,
+        0.915687751004016
+      ],
+      "balanced_accuracy": [
+        0.8145711240262951,
+        0.9406904287138583
+      ],
+      "accuracy": [
+        0.8,
+        0.93
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "GigaChat-2",
+    "temperature": 0.7,
+    "shots": 0,
+    "f1_minority": 0.5401459854014599,
+    "balanced_accuracy": 0.5,
+    "accuracy": 0.37,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.37,
+    "ci": {
+      "f1_minority": [
+        0.43719242125984253,
+        0.6394557823129252
+      ],
+      "balanced_accuracy": [
+        0.5,
+        0.5
+      ],
+      "accuracy": [
+        0.27975000000000005,
+        0.47
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "GigaChat-2",
+    "temperature": 0.7,
+    "shots": 5,
+    "f1_minority": 0.6065573770491803,
+    "balanced_accuracy": 0.6190476190476191,
+    "accuracy": 0.52,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.52,
+    "ci": {
+      "f1_minority": [
+        0.49122807017543857,
+        0.706766917293233
+      ],
+      "balanced_accuracy": [
+        0.5671641791044776,
+        0.6759508547008547
+      ],
+      "accuracy": [
+        0.42,
+        0.62
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "GigaChat-2",
+    "temperature": 0.7,
+    "shots": 20,
+    "f1_minority": 0.8354430379746836,
+    "balanced_accuracy": 0.8745173745173744,
+    "accuracy": 0.87,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.87,
+    "ci": {
+      "f1_minority": [
+        0.7428571428571429,
+        0.918918918918919
+      ],
+      "balanced_accuracy": [
+        0.8041666666666667,
+        0.9400723654454998
+      ],
+      "accuracy": [
+        0.8,
+        0.94
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "Qwen3-4B",
+    "temperature": 0,
+    "shots": 0,
+    "f1_minority": 0.0,
+    "balanced_accuracy": 0.023809523809523808,
+    "accuracy": 0.03,
+    "coverage": 0.04,
+    "abstentions": 96,
+    "selective_accuracy": 0.75,
+    "ci": {
+      "f1_minority": [
+        0.0,
+        0.0
+      ],
+      "balanced_accuracy": [
+        0.0,
+        0.0546875
+      ],
+      "accuracy": [
+        0.0,
+        0.07
+      ]
+    },
+    "format_failures": 96,
+    "incomplete": 0
+  },
+  {
+    "model": "Qwen3-4B",
+    "temperature": 0,
+    "shots": 5,
+    "f1_minority": 0.8505747126436781,
+    "balanced_accuracy": 0.8968253968253967,
+    "accuracy": 0.87,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.87,
+    "ci": {
+      "f1_minority": [
+        0.7631265664160402,
+        0.925
+      ],
+      "balanced_accuracy": [
+        0.8467741935483871,
+        0.9470242681047766
+      ],
+      "accuracy": [
+        0.8,
+        0.9302499999999998
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "Qwen3-4B",
+    "temperature": 0,
+    "shots": 20,
+    "f1_minority": 0.8918918918918919,
+    "balanced_accuracy": 0.9141999141999142,
+    "accuracy": 0.92,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.92,
+    "ci": {
+      "f1_minority": [
+        0.8059701492537313,
+        0.9589315068493149
+      ],
+      "balanced_accuracy": [
+        0.8489314789687924,
+        0.9687574404761905
+      ],
+      "accuracy": [
+        0.86,
+        0.97
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "Qwen3-4B",
+    "temperature": 0.7,
+    "shots": 0,
+    "f1_minority": 0.0,
+    "balanced_accuracy": 0.015873015873015872,
+    "accuracy": 0.02,
+    "coverage": 0.03,
+    "abstentions": 97,
+    "selective_accuracy": 0.6666666666666666,
+    "ci": {
+      "f1_minority": [
+        0.0,
+        0.0
+      ],
+      "balanced_accuracy": [
+        0.0,
+        0.041666666666666664
+      ],
+      "accuracy": [
+        0.0,
+        0.05
+      ]
+    },
+    "format_failures": 97,
+    "incomplete": 0
+  },
+  {
+    "model": "Qwen3-4B",
+    "temperature": 0.7,
+    "shots": 5,
+    "f1_minority": 0.8470588235294118,
+    "balanced_accuracy": 0.8912483912483913,
+    "accuracy": 0.87,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.87,
+    "ci": {
+      "f1_minority": [
+        0.759445723053318,
+        0.919551724137931
+      ],
+      "balanced_accuracy": [
+        0.835099597795593,
+        0.9426282305113381
+      ],
+      "accuracy": [
+        0.81,
+        0.93
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  },
+  {
+    "model": "Qwen3-4B",
+    "temperature": 0.7,
+    "shots": 20,
+    "f1_minority": 0.8918918918918919,
+    "balanced_accuracy": 0.9141999141999142,
+    "accuracy": 0.92,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "selective_accuracy": 0.92,
+    "ci": {
+      "f1_minority": [
+        0.8059701492537313,
+        0.9589315068493149
+      ],
+      "balanced_accuracy": [
+        0.8489314789687924,
+        0.9687574404761905
+      ],
+      "accuracy": [
+        0.86,
+        0.97
+      ]
+    },
+    "format_failures": 0,
+    "incomplete": 0
+  }
+]

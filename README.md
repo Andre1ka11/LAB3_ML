@@ -1,5 +1,13 @@
 # ЛР 3: общий банк задач
 
+## Итоговые материалы ЛР 3
+
+- [Итоговый ноутбук](notebooks/defense.ipynb) с основным экспериментом и разделом 13 о температурах 0 и 0.7.
+- [Отчёт Word](notebooks/Отчет_ЛР3_Сайфетдинов_АР.docx).
+- Журналы температурных прогонов: [YandexGPT](results/models/yandex/yandex-temperature-07-v1/events.jsonl), [DeepSeek](results/models/deepseek/deepseek-temperature-07-v1/events.jsonl), [GigaChat](results/temperature/archive/runs/gigachat/events.jsonl), [Qwen](results/temperature/archive/runs/local/events.jsonl).
+
+Для пересчёта установите зависимости из **requirements-defense.txt** и выполните Run All в ноутбуке из клона репозитория. Анализ выполняется по сохранённым ответам, ключи API и GPU не требуются.
+
 ## Сбер: GigaChat-2
 
 Ветка `modelGigaChat`: **`notebooks/gigachat_analysis.ipynb`**, 344 исходных ответа и анализ в `analysis/gigachat/`. Инструкция: **`docs/gigachat_run.md`**. Сравнение с Yandex/Qwen включает точный Макнемар с поправкой Holm. Первичные ошибки формата D и вторичная диагностика исполнения кода показаны раздельно. Ключ хранится только в локальном игнорируемом `.env.gigachat`.

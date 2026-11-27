@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-11-27T11:39:02.291583+00:00",
+  "original_registration_sha256": "100056be40407c1b258435a202f7bc7e07dac8b0243ca55c0bc0c7414ec05880",
+  "kind": "Analysis-rule clarification before scoring or inspecting generated answer values; generation plan unchanged",
+  "reason": "Rounding two significant digits can alter an otherwise correct numeric answer by more than the bank tolerance (e.g. 1.04 -> 1.0). Such quantization must not decide H7.",
+  "H7_primary_numeric_vote": "Do not round numeric answers. Enumerate all subsets of size at least 3 among the five valid answers. A subset is consistent if every pair differs by at most absolute_tolerance + relative_tolerance*max(abs(a),abs(b)), using task tolerance, without the reference value. Choose the unique largest consistent subset; if multiple largest subsets give representatives that are not mutually compatible, mark ambiguous/no consensus. Representative is the median of the selected subset. Exact Booleans, strings, A06 class. Invalid responses do not vote but remain in denominator 5. No reference or correctness used for grouping.",
+  "other_rules": "All hypothesis tests, fresh T0 controls, samples and generation parameters unchanged. Original registration retained, this timestamped clarification has precedence for numeric H7."
+}

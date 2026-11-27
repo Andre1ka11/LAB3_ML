@@ -1,0 +1,3 @@
+/results/temperature/archive/** -text
+/results/models/*/*-temperature-07-v1/*.jsonl -text
+*.docx binary
